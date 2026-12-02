@@ -7,6 +7,7 @@ TellyFox is copyrighted software (c) TellyFox, tellyfox.com. All rights reserved
 | Version | Build | Channel | For | APK |
 | --- | --- | --- | --- | --- |
 | 0.4.381 | 423 | beta (current) | TV boxes and sticks | [TellyFox-0.4.381-tv.apk](TellyFox-0.4.381-tv.apk) |
+| 0.4.381 | 423 | beta (current) | Phones and tablets | [TellyFox-0.4.381-mobile.apk](TellyFox-0.4.381-mobile.apk) |
 | 0.4.380 | 422 | stable (current) | TV boxes and sticks | [TellyFox-0.4.380-tv.apk](TellyFox-0.4.380-tv.apk) |
 | 0.4.380 | 422 | stable (current) | Phones and tablets | [TellyFox-0.4.380-mobile.apk](TellyFox-0.4.380-mobile.apk) |
 | 0.4.379 | 421 | stable | TV boxes and sticks | [TellyFox-0.4.379-tv.apk](TellyFox-0.4.379-tv.apk) |
